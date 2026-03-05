@@ -12,8 +12,7 @@
 - 点击送花动画
 
 ## 文件说明
-- `index.html` - 网站主页面
-- `bgm/` - 背景音乐文件夹（内有 bgm.mp3）
+- `index.html` - 网站主页
 
 ## 在线访问
 https://zyy0723zyy.github.io/valentine-website
